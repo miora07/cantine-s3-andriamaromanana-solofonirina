@@ -3,7 +3,7 @@
 - **Nom et prénom** : Solofonirina Sitraka Ny Aina Fitia
 - **Numéro d'étudiant** : ETU004685
 - **Rôle dans le binôme** : A
-- **Dépôt** :
+- **Dépôt** :https://github.com/miora07/cantine-s3-andriamaromanana-solofonirina
 - **Binôme** : Andriamaromanana Miora (ETU004695)
 
 ## Journal des tâches
