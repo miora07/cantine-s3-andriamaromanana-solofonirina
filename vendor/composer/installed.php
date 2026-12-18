@@ -3,7 +3,7 @@
         'name' => 'itu/cantine-tp-s3',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'a187f7719426fd8eff1d8feb9d1bd72fa12d76dc',
+        'reference' => '79c6ba1973d1d2df6f78adef4f4311e49a2a0ef8',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'itu/cantine-tp-s3' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'a187f7719426fd8eff1d8feb9d1bd72fa12d76dc',
+            'reference' => '79c6ba1973d1d2df6f78adef4f4311e49a2a0ef8',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

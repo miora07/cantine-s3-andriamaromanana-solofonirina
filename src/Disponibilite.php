@@ -8,4 +8,5 @@ function verifierDelai($dateDuJour, $dateReservation){
 
     return true;
 }
+
 ?>
