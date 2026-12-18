@@ -13,10 +13,11 @@
 Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
+<<<<<<< HEAD
 |---|---|---|---|---|
 | | | | | |
-| | | | | |
-| | | | | |
+=======
+
 
 ## Difficultés rencontrées
 
