@@ -4,7 +4,7 @@
 
 - **Nom et prénom** : Andriamaromanana Miora
 - **Numéro d'étudiant** : ETU4695
-- **Rôle dans le binôme** : A
+- **Rôle dans le binôme** : B
 - **Dépôt** : https://github.com/tahina-r/cantine-s3-rakotoarisoa-andrianaivo
 - **Binôme** : Solofonirina Sitraka Ny Aina Fitia (ETU4685)
 
