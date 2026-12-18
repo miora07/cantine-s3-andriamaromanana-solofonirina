@@ -14,6 +14,7 @@
 | 2026-12-18 15:05 | Résolution des conflits dans le code avec le binôme. | x | x | Vérification du code ensemble. |
 | 2026-12-18 15:45 | Réalisation de la fonction de disponibilité R4  | x | x | Relecture des validations R1 et R2 et R3 |
 | 2026-12-18 15:55 | Correction et vérification des validations. | x | x | Relecture du travail du binôme. |
+| 2026-12-18 16:00 |test | x |N1-15  | Relecture du travail du binôme. |
 
 ## Difficultés rencontrées
 
