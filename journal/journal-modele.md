@@ -14,7 +14,7 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |2026-12-18 14:51 |Fonction disponibilite R3|x|Relecture de  validation de R1 et R2|
-| | | | | |
+|2026-12-18 15:26  |Conflit regle |x| | |
 | | | | | |
 | | | | | |
 
