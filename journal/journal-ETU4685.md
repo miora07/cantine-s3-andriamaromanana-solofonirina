@@ -8,14 +8,12 @@
 
 ## Journal des tâches
 
-
-
-| Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée |
-|---|---|---|---|---|
-| 2026-12-18 14:30 | Réalisation de la fonction de validation R1 (nom, couverts et menu). | x | N1-01, N1-02, N1-03, N1-04, N1-05, N1-06, N1-07, N1-08, N1-09 | Relecture de Miora. |
-| 2026-12-18 14:50 | Réalisation de la fonction de validation R2 (format des dates, dates existantes et durée). | x | N1-10, N1-11, N1-12, N1-13, N1-14 | Relecture de Miora. |
-| 2026-12-18 15:00 | Intégration des validations R1 et R2 dans la route POST /reserver. | x | N1-01, N1-02, N1-03, N1-04, N1-05, N1-06, N1-07, N1-08, N1-09, N1-10, N1-11, N1-12, N1-13, N1-14 | Relecture croisée par Miora. |
-| 2026-12-18 16:00 | Correction de l'affichage des messages d'erreur avec Flight::render(). | x | N1-01, N1-02, N1-03, N1-04, N1-05, N1-06, N1-07, N1-08, N1-09, N1-10, N1-11, N1-12, N1-13, N1-14 | Vérification avec Miora. |
+| N° | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée |
+|---|---|---|---|---|---|
+| 1 | 2026-12-18 14:30 | Réalisation de la fonction de validation R1 (nom, couverts et menu). | x | N1-01, N1-02, N1-03, N1-04, N1-05, N1-06, N1-07, N1-08, N1-09 | Relecture de Miora. |
+| 2 | 2026-12-18 14:50 | Réalisation de la fonction de validation R2 (format des dates, dates existantes et durée). | x | N1-10, N1-11, N1-12, N1-13, N1-14 | Relecture de Miora. |
+| 3 | 2026-12-18 15:00 | Intégration des validations R1 et R2 dans la route POST /reserver. | x | N1-01, N1-02, N1-03, N1-04, N1-05, N1-06, N1-07, N1-08, N1-09, N1-10, N1-11, N1-12, N1-13, N1-14 | Relecture croisée par Miora. |
+| 4 | 2026-12-18 16:00 | Correction de l'affichage des messages d'erreur avec Flight::render(). | x | N1-01, N1-02, N1-03, N1-04, N1-05, N1-06, N1-07, N1-08, N1-09, N1-10, N1-11, N1-12, N1-13, N1-14 | Vérification avec Miora. |
 
 ## Difficultés rencontrées
 
